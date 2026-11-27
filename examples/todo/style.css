@@ -1,0 +1,35 @@
+/* Only theme tokens and base tag styles.
+   Classes live in features/<x>/styles.ts (checked by `npm run check`). */
+:root {
+  --bg: #f4f2ee;
+  --card: #ffffff;
+  --text: #1f1d1a;
+  --muted: #8a857c;
+  --line: #e7e3dc;
+  --accent: #2f6f5e;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161514;
+    --card: #211f1d;
+    --text: #ece8e1;
+    --muted: #9a948a;
+    --line: #34312d;
+    --accent: #6fbfa6;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.5 system-ui, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 48px 16px;
+}
+button, input { font: inherit; }
+button { cursor: pointer; }

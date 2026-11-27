@@ -1,0 +1,36 @@
+{
+  "name": "straightedge",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript UI framework for code written by an AI and reviewed by a human.",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "test": "tsc --noEmit -p . && node scripts/check.ts && npm run --silent check:tracker && node --import ./tools/tsx-register.ts --test \"test/**/*.test.ts\" \"test/**/*.test.tsx\"",
+    "build": "tsc -p .",
+    "dev": "node scripts/dev.ts",
+    "contracts": "node scripts/contracts.ts",
+    "check": "node scripts/check.ts",
+    "new:feature": "node scripts/new-feature.ts",
+    "build:app": "node scripts/build-app.ts",
+    "preview": "node scripts/preview.ts",
+    "tracker": "node scripts/tracker.ts",
+    "tracker:dev": "node scripts/tracker.ts dev",
+    "check:tracker": "node scripts/check.ts examples/tracker/client --shared examples/tracker/shared"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "esbuild": "^0.28.2",
+    "happy-dom": "^21.0.4",
+    "typescript": "^7.0.2",
+    "typescript-6": "npm:typescript@^6.0.3"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./jsx-runtime": "./src/jsx-runtime.ts",
+    "./jsx-dev-runtime": "./src/jsx-dev-runtime.ts",
+    "./devtools": "./src/devtools.ts",
+    "./testing": "./src/testing.ts",
+    "./server": "./src/server.ts"
+  }
+}

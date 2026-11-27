@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.tmp/
+dist-app/
+examples/tracker/server/data/*.db*

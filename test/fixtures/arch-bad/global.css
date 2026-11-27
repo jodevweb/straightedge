@@ -1,0 +1,5 @@
+/* Dirty: a global sheet that declares classes. */
+:root { --x: 1; }
+body { margin: 0; }
+.card { padding: 12.5px; }
+@media (max-width: 600px) { #app { display: none; } }
